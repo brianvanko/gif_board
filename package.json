@@ -4,14 +4,17 @@
   "description": "A gif board app to get started with the MEANR (aka RAMEN) stack",
   "main": "api.js",
   "scripts": {
-    "start": "babel-node server.js",
-    "watch": "nodemon --exec babel-node -- api.js"
+    "start": "babel-node api.js",
+    "watch": "nodemon --exec babel-node -- api.js",
+    "test": "vitest run",
+    "build:css": "sass --load-path=node_modules app/stylesheets/main.scss public/css/main.css"
   },
   "dependencies": {
     "alt": "^0.17.1",
     "async": "^1.4.0",
     "babel": "^5.6.23",
     "body-parser": "^1.13.2",
+    "bootstrap-sass": "~3.4.1",
     "cli-table": "^0.3.1",
     "compression": "^1.5.1",
     "ejs": "^2.3.4",
@@ -35,12 +38,17 @@
     "gulp-cssmin": "^0.1.7",
     "gulp-if": "^1.2.5",
     "gulp-plumber": "^1.0.1",
-    "gulp-sass": "^2.1.0",
     "gulp-streamify": "0.0.5",
     "gulp-uglify": "^1.2.0",
     "gulp-util": "^3.0.6",
+    "sass": "^1.80.0",
+    "supertest": "^7.0.0",
     "vinyl-source-stream": "^1.1.0",
+    "vitest": "^3.0.0",
     "watchify": "^3.3.0"
+  },
+  "engines": {
+    "node": ">=24"
   },
   "license": "ISC"
 }
